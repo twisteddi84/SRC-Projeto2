@@ -1,0 +1,12 @@
+# Ignore Python virtual environment
+/venv/
+/files/
+
+# Ignore MaxMind GeoLite2 database files
+GeoLite2-ASN.mmdb
+GeoLite2-Country.mmdb
+
+# Ignore Parquet data files
+data5.parquet
+test5.parquet
+servers5.parquet
